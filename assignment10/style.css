@@ -107,9 +107,8 @@ main {
 footer {
     min-height: 60px;
     width: fit-content;
-    margin: 0 auto;
+    margin: 80px auto 0;
     padding: 10px 20px;
-    margin-top: 80px;
 /*
 #6059f2 or #999 gray
 */
@@ -184,32 +183,17 @@ footer a:hover {
 
 }
 
-.detail-nav {
-    width: 100%;
-    background-color: #999;
-    padding: 12px;
-    text-align: center;
-}
-
-.detail-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 24px;
-    margin: 0 22px;
-}
-
-.detail-nav a:hover {
-    text-decoration: underline;
-}
 
 .detail-layout {
     display: flex;
     gap: 25px;
-    align-items: stretch;
+    align-items: flex-start;
+    width: 100%;
 }
 
 .detail-main {
-    width: 75%;
+    flex: 3;
+    min-width: 0;
 }
 
 .detail-picture {
@@ -237,7 +221,8 @@ footer a:hover {
 }
 
 .detail-downloads {
-    width: 25%;
+    flex: 1;
+    min-width: 0;
     background-color: #999;
     padding: 20px 25px;
     color: white;
@@ -259,4 +244,24 @@ footer a:hover {
 
 .detail-downloads a:hover {
     text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+
+    .detail-layout {
+        display: block;
+    }
+
+    .detail-picture {
+        height: 200px;
+    }
+
+    .detail-text {
+        font-size: 21px;
+        padding: 20px;
+    }
+
+    .detail-downloads {
+        margin-top: 20px;
+    }
 }
