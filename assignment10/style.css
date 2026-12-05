@@ -109,6 +109,7 @@ footer {
     width: fit-content;
     margin: 0 auto;
     padding: 10px 20px;
+    margin-top: 80px;
 /*
 #6059f2 or #999 gray
 */
@@ -181,4 +182,81 @@ footer a:hover {
         flex-wrap: wrap;
     }
 
+}
+
+.detail-nav {
+    width: 100%;
+    background-color: #999;
+    padding: 12px;
+    text-align: center;
+}
+
+.detail-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    margin: 0 22px;
+}
+
+.detail-nav a:hover {
+    text-decoration: underline;
+}
+
+.detail-layout {
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.detail-main {
+    width: 75%;
+}
+
+.detail-picture {
+    width: 100%;
+    height: 300px;
+    margin-bottom: 20px;
+    background-color: #6059f2;
+    overflow: hidden;
+}
+
+.detail-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.detail-text {
+    background-color: #6059f2;
+    color: white;
+    padding: 20px 35px;
+    font-size: 30px;
+    line-height: 1.35;
+    min-height: 300px;
+}
+
+.detail-downloads {
+    width: 25%;
+    background-color: #999;
+    padding: 20px 25px;
+    color: white;
+}
+
+.detail-downloads h2 {
+    margin-top: 0;
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.detail-downloads a {
+    display: block;
+    color: white;
+    font-size: 23px;
+    text-decoration: none;
+    margin: 22px 0;
+}
+
+.detail-downloads a:hover {
+    text-decoration: underline;
 }
